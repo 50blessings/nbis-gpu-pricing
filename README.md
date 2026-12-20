@@ -70,7 +70,7 @@ Without a Vast.ai key that site is skipped.
 | `tracker/build_report.py` | the report page |
 | `tracker/scrapers/` | one file per source group, plus shared fetching |
 
-## Caveats
+## Things to note
 
 * Costs (capex, power, opex) in `settings.py` are assumptions, not facts.
 * Only on-demand prices for up to 8 GPUs are compared; "starts at" prices are left out of medians.
